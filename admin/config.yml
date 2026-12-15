@@ -2,7 +2,7 @@ backend:
   name: github
   repo: pfes-civoria/appweb
   branch: main
-  base_url: https://TU-WORKER.workers.dev
+  base_url: https://pfes-decap-oauth.pablodecodina.workers.dev
   auth_endpoint: auth
 locale: es
 site_url: https://pfes-civoria.github.io/appweb/
