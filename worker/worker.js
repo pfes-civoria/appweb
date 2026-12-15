@@ -88,7 +88,7 @@ export default {
     if (event.origin !== allowedOrigin) return;
     window.removeEventListener("message", receiveMessage, false);
     window.opener.postMessage(
-      "authorization:github:success:" + ${content},
+      "authorization:github:success:" + ${JSON.stringify(content)},
       event.origin
     );
     window.close();
