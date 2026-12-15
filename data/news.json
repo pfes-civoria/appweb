@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "category": "Comunicado",
+      "published": true,
+      "date": "2026-12-15",
+      "title": "Creación de la página web oficial del Partido Federal Español",
+      "summary": "El Partido Federal Español pone en marcha su página web oficial para acercar su proyecto político, sus propuestas y su actividad municipal a toda la ciudadanía de Civoria.",
+      "body": "# El PFES estrena su página web oficial\n\nEl Partido Federal Español (PFES) da un nuevo paso en su consolidación con la puesta en marcha de su página web oficial, un espacio concebido para acercar nuestro proyecto político a la ciudadanía y ofrecer un canal de información sobre nuestra organización, nuestras propuestas y nuestra actividad institucional.\n\nEsta nueva plataforma nace con la voluntad de facilitar el acceso a nuestro ideario, dar a conocer a las personas que forman parte del partido y mantener informada a la ciudadanía sobre las iniciativas que impulsamos desde las instituciones en las que tenemos representación.\n\nDesde el PFES defendemos una política cercana, progresista y comprometida con la autonomía de los municipios. Creemos que cuestiones fundamentales como la vivienda, la educación y la sanidad deben ocupar un lugar prioritario en la acción política, y que las decisiones que afectan a cada territorio deben contar con la voz de quienes viven en él.\n\nLa puesta en marcha de esta web también supone un avance en nuestra organización y comunicación, permitiéndonos compartir comunicados, iniciativas y novedades de una manera más directa, transparente y accesible.\n\nSeguimos trabajando para construir una alternativa política basada en la justicia social, los servicios públicos y la capacidad de decisión de nuestros municipios.\n\n**Lo público de todos, las decisiones de aquí.**\n\n**Partido Federal Español (PFES)**"
+    },
+    {
       "date": "2026-12-08",
       "category": "Comunicado",
       "title": "Constitución del Partido Federal Español",
