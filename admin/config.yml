@@ -1,0 +1,37 @@
+backend:
+  name: github
+  repo: pfes-civoria/appweb
+  branch: main
+  base_url: https://TU-WORKER.workers.dev
+  auth_endpoint: auth
+locale: es
+site_url: https://pfes-civoria.github.io/appweb/
+display_url: https://pfes-civoria.github.io/appweb/
+media_folder: "uploads"
+public_folder: "/appweb/uploads"
+publish_mode: simple
+collections:
+  - name: "actualidad"
+    label: "Actualidad del PFES"
+    files:
+      - name: "comunicados"
+        label: "Comunicados y noticias"
+        file: "data/news.json"
+        format: "json"
+        fields:
+          - label: "Publicaciones"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.date}} · {{fields.title}}"
+            collapsed: true
+            fields:
+              - { label: "Fecha", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - label: "Categoría"
+                name: "category"
+                widget: "select"
+                options: ["Comunicado", "Actualidad", "Municipios", "Actividad institucional", "Elecciones"]
+                default: "Comunicado"
+              - { label: "Titular", name: "title", widget: "string" }
+              - { label: "Resumen", name: "summary", widget: "text" }
+              - { label: "Texto completo", name: "body", widget: "markdown", required: false }
+              - { label: "Publicado en la web", name: "published", widget: "boolean", default: true }
