@@ -1,0 +1,6 @@
+name = "pfes-decap-oauth"
+main = "worker.js"
+compatibility_date = "2026-12-15"
+[vars]
+SITE_ORIGIN = "https://pfes-civoria.github.io"
+ALLOWED_USERS = "PENDIENTE_USERNAME_GITHUB"
